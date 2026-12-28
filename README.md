@@ -1,2 +1,2 @@
 # seed
-A tiny os
+A browser. small one
